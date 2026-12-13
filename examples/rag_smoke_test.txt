@@ -1,0 +1,7 @@
+Hardware Doctor — RAG smoke test
+
+Document ID: HWD-RAG-2026-TEST
+Unique verification phrase: BLUE-THERMAL-ORBIT-5070
+
+This file contains synthetic test data only. It does not describe real hardware specifications.
+Use it to verify that Hardware Doctor can index a local text document, retrieve its contents, and cite the source filename.
